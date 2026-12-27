@@ -72,6 +72,7 @@ with t3:
     st.info('Randomised from 28 Sep. These tables cover the whole 8-week experiment and ignore the sidebar filters. '
             'The free-delivery lift fades from +37% in week 1 to 0% in week 8.')
     r = pd.read_csv('outputs/exp_results.csv')
+    r['p_value'] = r.p_value.map(lambda p: '<0.001' if p < 0.001 else f'{p:.3f}')
     st.dataframe(r, hide_index=True)
     w = pd.read_csv('outputs/exp_weekly.csv')
     w['err'] = (w.ci_high - w.ci_low)/2
