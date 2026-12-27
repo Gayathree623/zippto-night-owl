@@ -1,0 +1,2 @@
+metric,diff,ci_low,ci_high,lift_pct,p_value,night_users_change,others_change,night_users,others,night_pre,night_post_day,other_pre,other_post_day
+"Change in day orders per user (8 weeks), night users vs others",-0.04235057730194258,-0.11013978759029312,0.025438632986407958,-26.347871180266683,0.22076787351006233,-0.20308681672025725,-0.16073623941831466,7775,28469,3.9839228295819935,3.7808360128617364,3.943939021391689,3.7832027819733747
